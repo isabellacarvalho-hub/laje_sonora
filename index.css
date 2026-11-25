@@ -116,10 +116,7 @@ h1, h2, h3 {
     color: var(--branco);
     font-weight: 700;
     text-decoration: none;
-    padding-top: 16px;
-    padding-bottom: 16px;
-    padding-left: 28px;
-    padding-right: 28px;
+    padding: 16px 28px;
     border: none;
     font-family: var(--fonte-texto);
     font-size: 17px;
@@ -235,6 +232,6 @@ h1, h2, h3 {
 .rodape h4{
     font-family: var(--fonte-cartaz);
     font-size: 28px;
-    color: var(--tinta);
+    color: var(--fita);
     margin-bottom: 12px;
 }
